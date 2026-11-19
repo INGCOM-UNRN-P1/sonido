@@ -108,3 +108,7 @@ e inválidos, guardar y volver a leer, leer un archivo que no existe y generar u
 Con la onda en un arreglo se puede construir de todo: sumar tonos para hacer acordes,
 generar una melodía a partir de una partitura en texto, aplicar un *fade in*/*fade
 out*, invertir un sonido o mezclar dos archivos.
+
+## Contacto
+
+Martín René Vilugrón - mrvilugron@unrn.edu.ar - Ingeniería en Computación UNRN Andina
